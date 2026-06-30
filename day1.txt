@@ -1,0 +1,130 @@
+/*import java.util.*;
+
+public class Mat {
+    public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+       String pin=sc.nextLine();
+       String p="1234";
+       long ibalance=10000;
+       if(pin.equals(p)){
+         boolean a=true;
+         while(a){
+        System.out.println("Welcome\n1.Check  Balance\n2.Withdraw Money\n3.Deposit Money\n4.Exit\nEnter your choice(1/2/3/4):");
+        int n=sc.nextInt();
+       
+        switch(n){
+            case 1:
+              System.out.println("Yout Current Balance is: "+ibalance);
+              break;
+            case 2:
+             System.out.println("Enter your withdraw amount: ");
+             long withdraw=sc.nextLong();
+			 if(withdraw%100!=0){
+				  System.out.print("Enter correct amount");
+			 }
+             else if(withdraw>ibalance){
+                 System.out.println("Insufficient Balance");
+             }else{
+             ibalance-=withdraw;
+             System.out.println("Withdraw successful");
+             }
+             break;
+
+            case 3:
+              System.out.println("Enter your Deposit amount:");
+              long deposit=sc.nextLong();
+              ibalance+=deposit;
+              System.out.println("Deposit successful");
+              break;
+            case 4:
+              System.out.println("Thank You");
+              a=false;
+              break;
+            default:
+               System.out.println("Invalid Option");
+               
+        }
+        
+        }
+        }else{
+            System.out.println("Wrong Pin Number");
+        }
+
+       } 
+    }
+*/
+
+
+/*
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in); 
+        int num = sc.nextInt(); 
+        int d = 0;
+        while(num > 0){
+             d+= num%10;
+            num = num / 10;
+        }
+        System.out.println(d);
+    }
+}
+
+
+
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        int res = 0;
+        while(num > 0){ 
+            res += 1;
+            num = num / 10;
+        }
+        System.out.println(res);
+    }
+}
+
+
+
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in); 
+        System.out.println("Enter a num:- ");
+        int num = sc.nextInt(); 
+        int max = 0, rem = 0;
+        while(num > 0){ 
+            rem = num % 10; 
+            max = max > rem ? max : rem;
+            num = num / 10;
+        }
+        System.out.println(max);
+    }
+}
+
+
+
+
+
+
+
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in); 
+        System.out.println("Enter a num:- ");
+        int num = sc.nextInt(); // 6
+        int sum = 0;
+        for(int i=1;i<=num/2;i++){
+            if(num%i == 0) sum+=i;
+        }
+        System.out.println(sum == num);
+    }
+}
